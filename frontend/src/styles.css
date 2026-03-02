@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; background:#f5f7fb; margin:0; }
+.container { max-width: 1100px; margin: 1.2rem auto; padding: 1rem; }
+.card { background:#fff; border-radius: 10px; padding: 1rem; box-shadow: 0 2px 8px rgba(0,0,0,.07); margin-bottom: 1rem; }
+input,select,button { padding:.55rem; margin:.3rem; }
+table { width:100%; border-collapse: collapse; }
+th,td { border:1px solid #ddd; padding:.45rem; font-size: 0.9rem; }
+.msg { color:#004d9e; }
